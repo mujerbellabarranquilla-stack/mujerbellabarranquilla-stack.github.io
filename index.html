@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MujerBella Barranquilla | Vestidos y looks por WhatsApp</title>
+  <meta name="description" content="Vestidos, conjuntos, ropa de playa y pijamas para mujer en Barranquilla. Mira el catálogo y pide fácil por WhatsApp.">
+  <style>
+    :root {
+      --ink:#17111b; --muted:#6f6574; --paper:#fffaf7; --card:#ffffff;
+      --rose:#ff4f8b; --coral:#ff7a59; --sand:#ffe5c7; --gold:#c9944a;
+      --wa:#25D366; --darkwa:#128C7E; --line:#f0e4dc;
+      --shadow: 0 18px 50px rgba(35,20,45,.12);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;background:var(--paper);color:var(--ink)}
+    a{color:inherit}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(255,250,247,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .topline{background:linear-gradient(90deg,var(--rose),var(--coral));color:white;text-align:center;font-size:12px;font-weight:800;letter-spacing:.4px;padding:7px 12px}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;max-width:1120px;margin:auto}
+    .brand{font-weight:950;font-size:21px;text-decoration:none;letter-spacing:-.5px}
+    .brand span{color:var(--rose)}
+    .nav-actions{display:flex;gap:8px;align-items:center}
+    .pill{border:1px solid var(--line);background:white;border-radius:999px;padding:9px 12px;text-decoration:none;font-size:13px;font-weight:800}
+    .pill.wa{background:var(--wa);color:white;border-color:var(--wa)}
+    .hero{padding:28px 14px 18px;background:
+      radial-gradient(circle at 20% 0%, #ffe1ee 0, transparent 38%),
+      radial-gradient(circle at 100% 20%, #ffe1c8 0, transparent 35%),
+      linear-gradient(180deg,#fffaf7 0,#fff3ed 100%)}
+    .hero-inner{max-width:1120px;margin:auto;display:grid;gap:18px}
+    .eyebrow{display:inline-flex;width:max-content;background:white;border:1px solid var(--line);box-shadow:0 8px 20px rgba(255,79,139,.08);border-radius:999px;padding:8px 13px;font-size:12px;font-weight:900;color:var(--rose);text-transform:uppercase;letter-spacing:.5px}
+    h1{font-size:clamp(34px,9vw,68px);line-height:.94;margin:10px 0 12px;letter-spacing:-2px}
+    .hero p{font-size:17px;line-height:1.45;color:var(--muted);margin:0 0 16px;max-width:560px}
+    .cta-row{display:grid;grid-template-columns:1fr;gap:10px}
+    .big-btn{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;border-radius:16px;text-decoration:none;font-weight:950;border:0;box-shadow:var(--shadow)}
+    .big-btn.primary{background:var(--wa);color:white}
+    .big-btn.secondary{background:white;border:1px solid var(--line);color:var(--ink);box-shadow:none}
+    .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+    .trust div{background:rgba(255,255,255,.78);border:1px solid var(--line);border-radius:16px;padding:10px;text-align:center;font-size:12px;font-weight:800;color:var(--muted)}
+    .hero-card{display:none}
+    .section{max-width:1120px;margin:auto;padding:22px 14px}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:12px}
+    h2{margin:0;font-size:25px;letter-spacing:-.7px}
+    .section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+    .filters{display:flex;gap:8px;overflow-x:auto;padding:2px 0 14px;scrollbar-width:none}
+    .filter{white-space:nowrap;border:1px solid var(--line);background:white;border-radius:999px;padding:10px 13px;font-size:13px;font-weight:900;color:var(--muted);cursor:pointer}
+    .filter.active{background:var(--ink);color:white;border-color:var(--ink)}
+    .grid{display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:11px}
+    .card{background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 8px 28px rgba(35,20,45,.08);border:1px solid rgba(240,228,220,.75)}
+    .photo-wrap{position:relative;background:#f4eee9;aspect-ratio:3/4;overflow:hidden}
+    .photo-wrap img{width:100%;height:100%;object-fit:cover;display:block}
+    .badge{position:absolute;top:9px;left:9px;background:rgba(23,17,27,.88);color:white;border-radius:999px;padding:5px 9px;font-size:10px;font-weight:950}
+    .info{padding:10px}
+    .name{font-size:13px;font-weight:900;line-height:1.25;margin:0 0 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:32px}
+    .tags{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:9px}
+    .tag{font-size:10px;background:#fff0f5;color:#9e2859;border-radius:999px;padding:4px 7px;font-weight:850}
+    .small-wa{display:flex;align-items:center;justify-content:center;background:var(--wa);color:white;text-decoration:none;border-radius:12px;min-height:42px;font-size:12px;font-weight:950}
+    .about{background:white;border-block:1px solid var(--line);margin-top:14px}
+    .about-grid{max-width:1120px;margin:auto;padding:26px 14px;display:grid;gap:12px}
+    .about-box{background:linear-gradient(135deg,#fff8f1,#fff0f6);border:1px solid var(--line);border-radius:22px;padding:18px}
+    .about-box h3{margin:0 0 8px;font-size:18px}
+    .about-box p{margin:0;color:var(--muted);line-height:1.45;font-size:14px}
+    footer{background:var(--ink);color:white;padding:28px 14px 86px;text-align:center}
+    footer .brand{display:block;margin-bottom:8px;color:white}
+    footer p{color:rgba(255,255,255,.68);font-size:13px;margin:6px 0}
+    .social{display:flex;justify-content:center;gap:10px;margin-top:14px;flex-wrap:wrap}
+    .social a{color:white;text-decoration:none;border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:9px 12px;font-size:13px;font-weight:800}
+    .float-wa{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;background:var(--wa);color:white;text-decoration:none;border-radius:18px;min-height:56px;display:flex;align-items:center;justify-content:center;font-weight:950;box-shadow:0 16px 35px rgba(37,211,102,.35)}
+    @media (min-width:760px){
+      .hero-inner{grid-template-columns:1.05fr .95fr;align-items:center;padding:28px 0}
+      .cta-row{grid-template-columns:220px 190px}
+      .hero-card{display:block;justify-self:end;width:min(390px,100%);border-radius:34px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(1deg);background:white;padding:10px}
+      .hero-card img{width:100%;border-radius:26px;aspect-ratio:3/4;object-fit:cover;display:block}
+      .grid{grid-template-columns:repeat(4,1fr);gap:16px}
+      .card{border-radius:22px}
+      .info{padding:13px}
+      .name{font-size:14px}
+      .about-grid{grid-template-columns:repeat(3,1fr)}
+      .float-wa{left:auto;right:22px;width:255px}
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topline">Barranquilla • Pedidos por WhatsApp • Envíos coordinados</div>
+    <nav class="nav">
+      <a class="brand" href="#">Mujer<span>Bella</span></a>
+      <div class="nav-actions">
+        <a class="pill" href="#catalogo">Catálogo</a>
+        <a class="pill wa" href="https://wa.me/573244324067?text=Hola%20MujerBella%2C%20quiero%20ver%20el%20cat%C3%A1logo%20disponible." target="_blank">WhatsApp</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <span class="eyebrow">Looks frescos para la costa</span>
+          <h1>Vístete bella, sin dar tanta vuelta.</h1>
+          <p>Vestidos, conjuntos y ropa de salida para mujeres en Barranquilla. Mira el catálogo, escoge tu favorito y pregunta disponibilidad por WhatsApp.</p>
+          <div class="cta-row">
+            <a class="big-btn primary" href="https://wa.me/573244324067?text=Hola%20MujerBella%2C%20quiero%20comprar%20un%20look.%20%C2%BFMe%20ayudas%20con%20las%20opciones%20disponibles%3F" target="_blank">Pedir por WhatsApp</a>
+            <a class="big-btn secondary" href="#catalogo">Ver catálogo</a>
+          </div>
+          <div class="trust">
+            <div>Fotos reales</div>
+            <div>Asesoría rápida</div>
+            <div>Entrega coordinada</div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="assets/set-negro-mujerbella-whatsapp.jpeg" alt="Set negro MujerBella Barranquilla">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="catalogo">
+      <div class="section-head">
+        <div>
+          <h2>Catálogo MujerBella</h2>
+          <p>Toca una categoría o pregunta directo por WhatsApp.</p>
+        </div>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="Todos">Todo</button>
+        <button class="filter" data-filter="Vestidos">Vestidos</button>
+        <button class="filter" data-filter="Conjuntos">Conjuntos</button>
+        <button class="filter" data-filter="Playa">Playa</button>
+        <button class="filter" data-filter="Pijamas">Pijamas</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section class="about">
+      <div class="about-grid">
+        <div class="about-box">
+          <h3>Compra fácil</h3>
+          <p>Escríbenos por WhatsApp con el producto que te gustó y te confirmamos disponibilidad, talla y precio.</p>
+        </div>
+        <div class="about-box">
+          <h3>Para Barranquilla</h3>
+          <p>Looks pensados para salir cómoda, fresca y con actitud en el calorcito de la costa.</p>
+        </div>
+        <div class="about-box">
+          <h3>Asesoría antes de pedir</h3>
+          <p>Te ayudamos a escoger talla, color y estilo para que pidas con más seguridad.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#">Mujer<span>Bella</span></a>
+    <p>Moda femenina seleccionada para ti</p>
+    <p>Barranquilla, Colombia</p>
+    <div class="social">
+      <a href="https://www.instagram.com/kari01.123/" target="_blank">Instagram</a>
+      <a href="https://www.tiktok.com/@karinacamargo797" target="_blank">TikTok</a>
+      <a href="https://wa.me/573244324067" target="_blank">WhatsApp</a>
+    </div>
+    <p style="opacity:.45;margin-top:18px">© 2026 MujerBella. Todos los derechos reservados.</p>
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/573244324067?text=Hola%20MujerBella%2C%20quiero%20informaci%C3%B3n%20del%20cat%C3%A1logo." target="_blank">💬 Escribir a MujerBella</a>
+
+  <script>
+    const PRODUCTS = [{"src": "assets/set-negro-mujerbella-whatsapp.jpeg", "alt": "Set negro de top halter y falda con abertura para mujer en Colombia", "name": "Set negro de top halter y falda con abertura", "tags": ["Foto real", "Look de salida", "Consultar talla"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Set%20negro%20de%20top%20halter%20y%20falda%20con%20abertura.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Foto real", "category": "Conjuntos"}, {"src": "https://img.kwcdn.com/thumbnail/s/de99a585956625a301d93de79f7adb10_5db337def565.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Mono Sexy con Cordones", "name": "Mono Sexy con Cordones para Mujer", "tags": ["Negro", "Talla XS"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Mono%20Sexy%20con%20Cordones%20para%20Mujer.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Nuevo", "category": "Conjuntos"}, {"src": "https://img.kwcdn.com/thumbnail/s/11d4cf7cde8c36346881b740b67f45f7_e08a45396a2b.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Vestido Mini Contraste", "name": "Vestido Mini con Contraste, Cintura Alta, Manga Corta, Ajustado", "tags": ["Multicolor", "Talla M"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Vestido%20Mini%20con%20Contraste%2C%20Cintura%20Alta%2C%20Manga%20Corta%2C%20Ajustado.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Nuevo", "category": "Vestidos"}, {"src": "https://img.kwcdn.com/thumbnail/s/8bd5043d2dfd59f242171ecea080c15d_4baba4435c34.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Mini Falda Atrevida con Recortes", "name": "Mini Falda Atrevida con Recortes y Decoracion Metalica", "tags": ["Negro", "Talla XS"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Mini%20Falda%20Atrevida%20con%20Recortes%20y%20Decoracion%20Metalica.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "", "category": "Conjuntos"}, {"src": "https://img.kwcdn.com/thumbnail/s/d2cbb9999a35cdee4c5343d7eed39f56_c3f591b4911c.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Vestido Largo con Encaje", "name": "Vestido Largo sin Tirantes con Patchwork de Encaje, Elegante para Fiestas", "tags": ["Negro", "Talla XS"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Vestido%20Largo%20sin%20Tirantes%20con%20Patchwork%20de%20Encaje%2C%20Elegante%20para%20Fiestas.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Elegante", "category": "Vestidos"}, {"src": "https://img.kwcdn.com/thumbnail/s/194a191ab42ed2eba8f8168dd76372d3_274a4d1a09a3.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Vestido Negro de Tul", "name": "Vestido Negro de Tul con Mangas Largas, Panel de Malla y Volantes", "tags": ["Negro", "Talla S"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Vestido%20Negro%20de%20Tul%20con%20Mangas%20Largas%2C%20Panel%20de%20Malla%20y%20Volantes.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "", "category": "Playa"}, {"src": "https://img.kwcdn.com/product/aisvc_image/nail/ec98a2207a94cd87948df64e100e0716/bba1052d-d427-471c-9d19-1f07e9407cf2.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Mini Vestido Rojo con Volantes", "name": "Mini Vestido con Tirantes Ajustables, Volantes y Escote Evase", "tags": ["Rojo", "Talla XS"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Mini%20Vestido%20con%20Tirantes%20Ajustables%2C%20Volantes%20y%20Escote%20Evase.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Nuevo", "category": "Vestidos"}, {"src": "https://img.kwcdn.com/thumbnail/s/3cb144532aa534941d1d95e16029e3f0_268630f8964d.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Vestido Mini Floral Bohemio", "name": "Vestido Mini Casual con Estampado Floral, Estilo Bohemio de Verano", "tags": ["Floral", "Talla S"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Vestido%20Mini%20Casual%20con%20Estampado%20Floral%2C%20Estilo%20Bohemio%20de%20Verano.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "", "category": "Vestidos"}, {"src": "https://img.kwcdn.com/thumbnail/s/e492e272b8cd3ae0ac00204d0406860c_7778c86b6bd2.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Top Halter Sin Espalda", "name": "Top Sin Mangas Estilo Halter Sin Espalda", "tags": ["Negro", "Talla XS"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Top%20Sin%20Mangas%20Estilo%20Halter%20Sin%20Espalda.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "", "category": "Conjuntos"}, {"src": "https://img.kwcdn.com/thumbnail/s/e99ba6f6b96decf0868b5c9c4eaffe4e_25e240124650.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Vestido Leopardo con Lentejuelas", "name": "Vestido Tubo Estampado Leopardo con Lentejuelas y Patchwork", "tags": ["Leopardo", "Talla S"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Vestido%20Tubo%20Estampado%20Leopardo%20con%20Lentejuelas%20y%20Patchwork.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Exclusivo", "category": "Vestidos"}, {"src": "https://img.kwcdn.com/thumbnail/s/d1a5f74f275e4a4f213707b7552120c1_aa3dac07b81d.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Vestido Manga Larga Leopardo", "name": "Vestido Ajustado Manga Larga Estampado Leopardo, Cuello Alto", "tags": ["Leopardo", "Talla S"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Vestido%20Ajustado%20Manga%20Larga%20Estampado%20Leopardo%2C%20Cuello%20Alto.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "", "category": "Vestidos"}, {"src": "https://img.kwcdn.com/thumbnail/s/f2211cd9fe75cc9fef3072d8c38d1b95_953eb747065d.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Vestido Malla Playa", "name": "Vestido de Malla con Lazo Calado, Cuello Halter - Cover Up Playa", "tags": ["Negro", "Talla Unica"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Vestido%20de%20Malla%20con%20Lazo%20Calado%2C%20Cuello%20Halter%20-%20Cover%20Up%20Playa.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Playa", "category": "Playa"}, {"src": "https://img.kwcdn.com/thumbnail/s/0346158ff54de7db2db27995a38e2f5c_69388a994d0c.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Top Manga Larga Hombros Descubiertos", "name": "Top Manga Larga con Hombros Descubiertos y Manga Abullonada", "tags": ["Negro", "Talla XS"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Top%20Manga%20Larga%20con%20Hombros%20Descubiertos%20y%20Manga%20Abullonada.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Nuevo", "category": "Conjuntos"}, {"src": "https://img.kwcdn.com/thumbnail/s/d8728f8b6931d4e6fefc26b157b173e7_6ebaeeee6a5f.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Vestido Estilo Chino Dragon", "name": "Vestido Ajustado Estilo Chino con Estampado de Dragon y Abertura", "tags": ["Azul Oscuro", "Talla XS"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Vestido%20Ajustado%20Estilo%20Chino%20con%20Estampado%20de%20Dragon%20y%20Abertura.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Exclusivo", "category": "Vestidos"}, {"src": "https://img.kwcdn.com/thumbnail/s/6bd60f577d3f4aee86c211f6910885b9_c549845d9da0.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Vestido Maxi Leopardo Malla", "name": "Vestido Maxi Manga Larga con Malla Transparente y Estampado Leopardo", "tags": ["Leopardo", "Talla XS"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Vestido%20Maxi%20Manga%20Larga%20con%20Malla%20Transparente%20y%20Estampado%20Leopardo.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "", "category": "Playa"}, {"src": "https://img.kwcdn.com/thumbnail/s/7a36a4bf4fffd19209102760b0a5a45a_44c3702ea953.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Conjunto Top Halter y Falda Y2K", "name": "Conjunto 2 Piezas: Top Halter y Falda con Encaje, Estilo Y2K", "tags": ["Azul Mar", "Talla S"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Conjunto%202%20Piezas%3A%20Top%20Halter%20y%20Falda%20con%20Encaje%2C%20Estilo%20Y2K.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Nuevo", "category": "Conjuntos"}, {"src": "https://img.kwcdn.com/thumbnail/s/ced13ff2f4a0904a3d0f8bf50d920b61_b95cdd26f080.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Vestido Verano Halter Pedreria", "name": "Vestido de Verano Halter con Pedreria Metalica, Espalda Abierta", "tags": ["Negro", "Talla S"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Vestido%20de%20Verano%20Halter%20con%20Pedreria%20Metalica%2C%20Espalda%20Abierta.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Elegante", "category": "Vestidos"}, {"src": "https://img.kwcdn.com/thumbnail/s/0f218417711eca712bac6edae9afcbf4_820f74314999.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Bikini Flor Tridimensional", "name": "Traje de Bano 3 Piezas, Bikini Halter con Flor Tridimensional", "tags": ["Amarillo", "Talla S"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Traje%20de%20Bano%203%20Piezas%2C%20Bikini%20Halter%20con%20Flor%20Tridimensional.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Playa", "category": "Playa"}, {"src": "https://img.kwcdn.com/thumbnail/s/e57acb26f6cc49220d66b5c942f112c1_81ead869cfe5.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Vestido Elegante Abertura Alta", "name": "Vestido Elegante Sin Mangas con Abertura Alta, Ideal para Fiestas", "tags": ["Rojo Oscuro", "Talla XS"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Vestido%20Elegante%20Sin%20Mangas%20con%20Abertura%20Alta%2C%20Ideal%20para%20Fiestas.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Elegante", "category": "Vestidos"}, {"src": "https://img.kwcdn.com/thumbnail/s/d2119538b4dd4c098c30e8c708684115_68c872383c6d.jpeg?imageView2/2/w/600/q/70/format/avif", "alt": "Vestido Blanco Escote Diagonal", "name": "Vestido Ajustado Sexy Estilo Europeo con Escote Diagonal, Blanco", "tags": ["Blanco", "Talla S"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Vestido%20Ajustado%20Sexy%20Estilo%20Europeo%20con%20Escote%20Diagonal%2C%20Blanco.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Nuevo", "category": "Vestidos"}, {"src": "https://img.kwcdn.com/thumbnail/s/5b3a9f57137030e6f6d2982a9017415e_c0a16e8edc3c.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Vestido Leopardo Halter", "name": "Vestido Bodycon Halter Sin Mangas Estampado Leopardo, Ideal Para Casa y Salidas", "tags": ["Colores Mixtos", "Talla S"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Vestido%20Bodycon%20Halter%20Sin%20Mangas%20Estampado%20Leopardo%2C%20Ideal%20Para%20Casa%20y%20Salidas.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Nuevo", "category": "Vestidos"}, {"src": "https://img.kwcdn.com/thumbnail/s/05d7290d673583a6fa4e6677aac93cfd_941d6ab044e2.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Camisón Sexy Encaje Rosa", "name": "Camisón Sexy con Encaje de Contraste y Tirantes, Para Todas las Temporadas", "tags": ["Rosa", "Talla S"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Camis%C3%B3n%20Sexy%20con%20Encaje%20de%20Contraste%20y%20Tirantes%2C%20Para%20Todas%20las%20Temporadas.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Nuevo", "category": "Pijamas"}, {"src": "https://img.kwcdn.com/thumbnail/s/8ea285dd99c747c9e5d9799ba777049c_a5e78908a76a.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Camisón Elegante Encaje Rosa", "name": "Camisón Elegante con Encaje y Tirantes, Cómodo y Femenino", "tags": ["Rosa", "Talla S"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Camis%C3%B3n%20Elegante%20con%20Encaje%20y%20Tirantes%2C%20C%C3%B3modo%20y%20Femenino.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Nuevo", "category": "Pijamas"}, {"src": "https://img.kwcdn.com/thumbnail/s/004f17bd646e42b6173164f4bed7814a_ef491f06aa48.jpg?imageView2/2/w/600/q/70/format/avif", "alt": "Camisón Negro Cuello V", "name": "Camisón Sexy Cuello V con Tirantes, Vestido Corto Elegante", "tags": ["Negro", "Talla S"], "href": "https://wa.me/573244324067?text=Hola%20MujerBella%2C%20vi%20en%20la%20p%C3%A1gina%20el%20producto%3A%20Camis%C3%B3n%20Sexy%20Cuello%20V%20con%20Tirantes%2C%20Vestido%20Corto%20Elegante.%20%C2%BFMe%20confirmas%20precio%2C%20talla%20disponible%20y%20entrega%20en%20Barranquilla%3F", "badge": "Nuevo", "category": "Pijamas"}];
+    const grid = document.getElementById('grid');
+    const filters = document.querySelectorAll('.filter');
+
+    function render(filter = 'Todos') {
+      const list = filter === 'Todos' ? PRODUCTS : PRODUCTS.filter(p => p.category === filter);
+      grid.innerHTML = list.map(p => `
+        <article class="card">
+          <div class="photo-wrap">
+            ${p.badge ? `<span class="badge">${p.badge}</span>` : ''}
+            <img src="${p.src}" alt="${p.alt || p.name}" loading="lazy">
+          </div>
+          <div class="info">
+            <h3 class="name">${p.name}</h3>
+            <div class="tags">${p.tags.slice(0,3).map(t => `<span class="tag">${t}</span>`).join('')}</div>
+            <a class="small-wa" href="${p.href}" target="_blank">Consultar por WhatsApp</a>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    filters.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filters.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        render(btn.dataset.filter);
+      });
+    });
+    render();
+  </script>
+</body>
+</html>
